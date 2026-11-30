@@ -48,8 +48,7 @@ melyx/
 ├── melyx.py           # Tkinter interface: screens, dashboard, pop-ups
 ├── melyx_engine.py    # Game logic only (no GUI code): state, events, scoring
 ├── melyx_minigame.py  # Asteroid Dodge training game
-├── README.md
-└── .gitignore
+└── README.md
 ```
 The engine is separate from the interface, so it can be tested on its own:
 ```python
@@ -62,7 +61,7 @@ print(s["log"])
 ## 🧠 Python concepts used
 Variables and data types, conditionals, loops, functions, **dictionaries** (missions, resources, game state), **lists** (objectives, log, discoveries, events), the `random` module, arithmetic and string formatting. Tkinter is used only in the interface files.
 
-## ⚠️ Code in Place note
+## ⚠️ Code in Place
 The Code in Place browser IDE does not open Tkinter windows, so run MELYX locally (VS Code, PyCharm or IDLE). The game logic in `melyx_engine.py` has no GUI code, so a console version can be built on it.
 
 ## 📜 License
