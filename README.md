@@ -48,6 +48,7 @@ melyx/
 ├── melyx.py           # Tkinter interface: screens, dashboard, pop-ups
 ├── melyx_engine.py    # Game logic only (no GUI code): state, events, scoring
 ├── melyx_minigame.py  # Asteroid Dodge training game
+├── screenshot.png
 └── README.md
 ```
 The engine is separate from the interface, so it can be tested on its own:
