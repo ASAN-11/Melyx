@@ -6,7 +6,7 @@
 
 Built in Python with Tkinter as my final project for **Stanford's Code in Place X**.
 
-<!-- Add screenshots here, e.g. ![Dashboard](screenshots/dashboard.png) -->
+![Dashboard](screenshot.png)
 
 ## ✨ Features
 - **3 missions:** Lunar Expedition (Easy), Mars Expedition (Hard), Deep Space Expedition (Very Hard)
