@@ -22,7 +22,7 @@ Built in Python with Tkinter as my final project for **Stanford's Code in Place 
 1. Install [Python 3.8+](https://www.python.org/downloads/) (Tkinter is included on Windows and macOS; on Linux run `sudo apt install python3-tk`).
 2. Clone the repo:
    ```bash
-   git clone https://github.com/<your-username>/melyx.git
+   git clone https://github.com/ASAN-11/melyx.git
    cd melyx
    ```
 3. Start the game:
