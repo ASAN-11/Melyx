@@ -69,4 +69,4 @@ The Code in Place browser IDE does not open Tkinter windows, so run MELYX locall
 MIT License. Free to use, learn from and modify.
 
 ## 👤 Author
-Created by **<Your Name>** for Stanford Code in Place.
+Created by **Ashish Anand** for Stanford Code in Place X.
