@@ -4,7 +4,7 @@
 
 **MELYX** is an interactive space mission simulator. You are the commander: plan the mission, manage limited resources, react to emergencies, explore, and bring the crew home safely.
 
-Built in Python with Tkinter as my final project for **Stanford's Code in Place**.
+Built in Python with Tkinter as my final project for **Stanford's Code in Place X**.
 
 <!-- Add screenshots here, e.g. ![Dashboard](screenshots/dashboard.png) -->
 
